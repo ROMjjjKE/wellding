@@ -198,3 +198,7 @@ background:repeating-linear-gradient(115deg,rgba(255,255,255,.16) 0 1px,transpar
   .hero__figs span{color:rgba(251,251,249,.82)}
   .hero__figs b{font-size:19px}
 }
+/* полоса всех страниц: на десктопе переносим пункты, чтобы ничего не обрезалось */
+.strip__in{flex-wrap:wrap;overflow-x:visible;row-gap:0}
+.strip a{white-space:normal}
+@media(max-width:720px){.strip__in{flex-wrap:nowrap;overflow-x:auto}.strip a{white-space:nowrap}}

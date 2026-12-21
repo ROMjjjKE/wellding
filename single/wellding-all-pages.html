@@ -14,7 +14,7 @@ img{display:block;max-width:100%}
 h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.05;margin:0;text-transform:uppercase;letter-spacing:.01em}
 .wrap{width:min(1240px,100% - 40px);margin:0 auto}
 .hdr{position:sticky;top:0;background:rgba(239,240,238,.95)}
-.strip{overflow-x:auto}
+.strip{border-bottom:1px solid rgba(0,0,0,.1)}
 .burger{display:flex}
 [hidden]{display:none!important}
 </style>
@@ -220,6 +220,10 @@ background:repeating-linear-gradient(115deg,rgba(255,255,255,.16) 0 1px,transpar
   .hero__figs span{color:rgba(251,251,249,.82)}
   .hero__figs b{font-size:19px}
 }
+/* полоса всех страниц: на десктопе переносим пункты, чтобы ничего не обрезалось */
+.strip__in{flex-wrap:wrap;overflow-x:visible;row-gap:0}
+.strip a{white-space:normal}
+@media(max-width:720px){.strip__in{flex-wrap:nowrap;overflow-x:auto}.strip a{white-space:nowrap}}
 
 </style>
 <style>.wpage[hidden]{display:none!important}</style>
